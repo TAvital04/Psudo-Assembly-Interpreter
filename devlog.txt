@@ -1,0 +1,2 @@
+gcc -o vm.exe vm.c
+./vm.exe samplein.txt
